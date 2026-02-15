@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FrontEnd Bootcamp</title>
+
+    <!-- font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!-- map link -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+
+    <!-- Option 1: bootstrap Include in HTML -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg bg-dark py-3 navbar-dark" id="header">
+      <div class="container">
+        <a href="#" class="navbar-brand">ForntEnd Bootcamp</a>
+
+        <button
+          type="button"
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#navmenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navmenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a href="#learn" class="nav-link">What you'll learn</a>
+            </li>
+            <li class="nav-item">
+              <a href="#question" class="nav-link">Question</a>
+            </li>
+            <li class="nav-item">
+              <a href="#instructors" class="nav-link">Instructors</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Start of showcase -->
+
+    <section class="bg-dark p-5 p-lg-0 text-center text-sm-start text-light">
+      <div class="container">
+        <div class="d-sm-flex align-items-center justify-content-center">
+          <div>
+            <h1>Become a <span class="text-warning">Web Developer</span></h1>
+            <p class="lead py-5">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum
+              omnis iste totam ipsa odit. Ullam quae aperiam nesciunt sed
+              quisquam id voluptas possimus reiciendis, nostrum autem maxime
+              nemo velit voluptatem!
+            </p>
+            <button class="btn btn-lg btn-primary">start Enrollment</button>
+          </div>
+
+          <img
+            class="img-fluid w-50 d-none d-md-block"
+            src="./img/showcase.svg"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- start of Newsletter -->
+
+    <section class="bg-primary p-5 text-light">
+      <div class="container">
+        <div class="d-md-flex align-items-center justify-content-between">
+          <h3 class="mb-1 mb-md-3">Sign up for our Newsletter</h3>
+
+          <div class="input-group news-input">
+            <input type="text" class="form-control" placeholder="Enter Email" />
+            <button class="btn btn-lg btn-dark" type="button">Button</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boxes -->
+    <section class="p-5">
+      <div class="container">
+        <div class="row text-center gap-3">
+          <div class="col-md">
+            <div class="card bg-dark text-light">
+              <div class="card-body text-center">
+                <span class="h1 mb-3"><i class="fa-solid fa-laptop"></i></span>
+                <h1 class="card-title mb-3">virtual</h1>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis
+                  minus odit quis voluptatum sapiente ipsa!
+                </p>
+                <a href="" class="btn btn-primary m-5">read more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="card bg-secondary">
+              <div class="card-body text-center">
+                <span class="h1 mb-3"
+                  ><i class="fa-solid fa-circle-user"></i
+                ></span>
+                <h1 class="card-title mb-3">hybrid</h1>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis
+                  minus odit quis voluptatum sapiente ipsa!
+                </p>
+                <a href="" class="btn btn-dark m-5">read more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="card bg-dark text-light">
+              <div class="card-body text-center">
+                <span class="h1 mb-3"
+                  ><i class="fa-solid fa-people-line"></i
+                ></span>
+                <h1 class="card-title mb-3">In person</h1>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis
+                  minus odit quis voluptatum sapiente ipsa!
+                </p>
+                <a href="" class="btn btn-primary m-5">read more</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learn section -->
+    <section id="learn" class="p-5">
+      <div class="container">
+        <div class="row align-items-center justify-content-between">
+          <div class="col-md">
+            <img src="./img/fundamentals.svg" class="img-fluid" />
+          </div>
+          <div class="col-md p-5">
+            <h2>learn the fundamentals</h2>
+            <p class="lead">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo,
+              est!
+            </p>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Suscipit
+              eos corrupti quaerat, excepturi quisquam provident!
+            </p>
+            <a href="" class="btn btn-light">
+              <span><i class="fa-solid fa-chevron-right"></i></span>
+              Read more
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-5 bg-dark text-light">
+      <div class="container">
+        <div class="row align-items-center justify-content-between">
+          <div class="col-md p-5">
+            <h2>Learn React</h2>
+            <p class="lead">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo,
+              est!
+            </p>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Suscipit
+              eos corrupti quaerat, excepturi quisquam provident!
+            </p>
+            <a href="" class="btn btn-light pt-3">
+              <span><i class="fa-solid fa-chevron-right"></i></span>
+              Read more
+            </a>
+          </div>
+          <div class="col-md">
+            <img src="./img/react.svg" class="img-fluid" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="question" class="p-5">
+      <div class="container">
+        <h3 class="text-center">Frequntly Asked Questions</h3>
+        <div class="accordion accordion-flush" id="questions">
+          <!-- item1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="flush-headingOne">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseOne"
+              >
+                Where exactly you are?
+              </button>
+            </h2>
+            <div
+              id="flush-collapseOne"
+              class="accordion-collapse collapse"
+              data-bs-parent="#questions"
+            >
+              <div class="accordion-body">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum,
+                alias.lorem10
+              </div>
+            </div>
+          </div>
+          <!-- item2 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="flush-headingTwo">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseTwo"
+              >
+                How much it cost to attend?
+              </button>
+            </h2>
+            <div
+              id="flush-collapseTwo"
+              class="accordion-collapse collapse"
+              data-bs-parent="#questions"
+            >
+              <div class="accordion-body">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minima
+                dicta quae itaque ipsum doloremque tempore officiis nihil fugit
+                eligendi tenetur?
+              </div>
+            </div>
+          </div>
+          <!-- item3 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="flush-headingThree">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseThree"
+              >
+                What do i need to know ?
+              </button>
+            </h2>
+            <div
+              id="flush-collapseThree"
+              class="accordion-collapse collapse"
+              data-bs-parent="#questions"
+            >
+              <div class="accordion-body">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa
+                optio error rerum recusandae autem voluptates debitis corrupti
+                repudiandae maiores. Aut.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instructors -->
+    <section id="instructors" class="p-5 bg-primary">
+      <div class="container">
+        <h2 class="text-center text-light">Our Instructors</h2>
+        <p class="text-center lead text-light my-3">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          Reprehenderit, cupiditate!
+        </p>
+
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-3">
+            <div class="card bg-light">
+              <div class="card-body text-center">
+                <img
+                  src="https://randomuser.me/portraits/men/30.jpg"
+                  class="rounded-circle"
+                  alt=""
+                />
+                <h3 class="card-title my-2">Jhon Doe</h3>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Voluptatibus iure odit tenetur assumenda modi neque?
+                </p>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-facebook"></i
+                ></a>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-twitter"></i
+                ></a>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card bg-light">
+              <div class="card-body text-center">
+                <img
+                  src="https://randomuser.me/portraits/men/35.jpg"
+                  class="rounded-circle"
+                  alt=""
+                />
+                <h3 class="card-title my-2">Antony</h3>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Voluptatibus iure odit tenetur assumenda modi neque?
+                </p>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-facebook"></i
+                ></a>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-twitter"></i
+                ></a>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card bg-light">
+              <div class="card-body text-center">
+                <img
+                  src="https://randomuser.me/portraits/men/33.jpg"
+                  class="rounded-circle"
+                  alt=""
+                />
+                <h3 class="card-title my-2">Ahmed</h3>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Voluptatibus iure odit tenetur assumenda modi neque?
+                </p>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-facebook"></i
+                ></a>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-twitter"></i
+                ></a>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card bg-light">
+              <div class="card-body text-center">
+                <img
+                  src="https://randomuser.me/portraits/men/31.jpg"
+                  class="rounded-circle"
+                  alt=""
+                />
+                <h3 class="card-title my-2">Alex</h3>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Voluptatibus iure odit tenetur assumenda modi neque?
+                </p>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-facebook"></i
+                ></a>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-twitter"></i
+                ></a>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+                <a href="" class="text-dark"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact and map -->
+    <section class="p-5">
+      <h2 class="text-center">Contact Info</h2>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md">
+            <ul class="list-group list-group-flush lead">
+              <li class="list-group-item">
+                <span class="fw-bold">Location:</span>
+                Kabul ,Afghanistan
+              </li>
+              <li class="list-group-item">
+                <span class="fw-bold">Enrollment Phone:</span>
+                +93773461946
+              </li>
+              <li class="list-group-item">
+                <span class="fw-bold">Student phone:</span>
+                +93773461946
+              </li>
+              <li class="list-group-item">
+                <span class="fw-bold">Enrollment Email:</span>
+                alihussaini46@gamail.com
+              </li>
+            </ul>
+          </div>
+          <div class="col-md">
+            <div id="map"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="p-5 bg-dark position-relative text-light text-center">
+      <div class="container">
+        <p class="lead">CopyRight &copy;2026 FrontEnd Bootcamp</p>
+        <a href="#header" class="position-absolute bottom-0 end-0 p-5"
+          ><i class="fa-solid fa-circle-arrow-up"></i
+        ></a>
+      </div>
+    </section>
+
+    <!-- Scripts for bootstrap -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Scripts for map -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+      var map = L.map("map").setView([34.5553, 69.2075], 13);
+
+      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: "© OpenStreetMap contributors",
+      }).addTo(map);
+
+      L.marker([34.5553, 69.2075])
+        .addTo(map)
+        .bindPopup("Kabul, Afghanistan")
+        .openPopup();
+    </script>
+  </body>
+</html>
